@@ -1,0 +1,229 @@
+/* ------------------------------------------------------------------ */
+/* Phone layout (600px and narrower)                                  */
+/* Loaded last from style.css so it can adjust the rules above.       */
+/* ------------------------------------------------------------------ */
+
+/* Touch screens have no hover, so cards should not stay faded */
+@media (hover: none) {
+  .card {
+    opacity: 1;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  /* The desktop sizes shrink with the screen width and end up at
+     4 to 8px on a phone. Give them readable floors instead. */
+  :root {
+    --font-12: 12px;
+    --font-18: 14px;
+    --font-24: 15px;
+    --font-32: 18px;
+    --font-48: 22px;
+    --font-64: 28px;
+    --font-128: 48px;
+  }
+
+  body {
+    min-width: 0;
+  }
+
+  section {
+    padding: 0 6%;
+    margin: 40px 0 24px 0;
+  }
+
+  /* Hero: let the height follow the content */
+  .container,
+  .cont_home {
+    height: auto;
+    padding-bottom: 32px;
+  }
+
+  .cont_home {
+    /* room for the logo strip that sits at the bottom */
+    padding-bottom: calc(10vh + 2rem + 24px);
+  }
+
+  .container-content {
+    padding: 24px 6%;
+    gap: 24px;
+  }
+
+  .container .gambar {
+    width: min(60vw, 240px);
+    height: min(60vw, 240px);
+  }
+
+  .container .description {
+    width: 100%;
+    height: auto;
+    gap: 16px;
+  }
+
+  .container .description h3 {
+    line-height: 1.5;
+    text-align: left;
+  }
+
+  .selengkapnya {
+    scale: 1;
+  }
+
+  .video-frame {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .video-frame iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  /* Section titles: keep the side bars from covering the text */
+  section h1:not(.flex-column) {
+    gap: 12px;
+    font-size: var(--font-64);
+  }
+
+  section h1:not(.flex-column) > div {
+    flex: 1 1 0;
+    width: auto !important;
+    min-width: 12px;
+    height: 16px;
+  }
+
+  section h1:not(.flex-column) > span {
+    flex: 0 1 auto;
+    text-align: center;
+    font-size: var(--font-64) !important;
+    line-height: 1.2;
+  }
+
+  .section-desc {
+    text-align: left;
+    line-height: 1.5;
+  }
+
+  /* Card rows become a single column */
+  .cards-container,
+  .box-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .card {
+    width: min(100%, 340px) !important;
+    height: auto !important;
+  }
+
+  .card-top {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 150px;
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .card-top img {
+    width: 72px;
+    height: 72px;
+  }
+
+  .card-top .card-title {
+    width: auto !important;
+    padding: 6px 14px;
+  }
+
+  .card-bottom {
+    width: 100% !important;
+    height: auto !important;
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .card .selengkapnya {
+    scale: 1;
+  }
+
+  .card-desc {
+    text-align: left;
+    line-height: 1.5;
+  }
+
+  .card-title-paket {
+    padding: 6px 14px;
+  }
+
+  /* "Cara menggunakan" steps: one per row */
+  .cara_menggunakan_ai .cards-container {
+    display: flex;
+    grid-template-columns: none;
+    width: 100%;
+  }
+
+  .butterfly-card,
+  .butterfly-card-1,
+  .butterfly-card-2 {
+    width: 100% !important;
+    max-width: none;
+    height: auto !important;
+    border-radius: 25px;
+    flex-direction: column-reverse !important;
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .butterfly-card .card-top,
+  .butterfly-card:nth-child(n) .card-top {
+    min-height: 0;
+    padding: 0;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    align-self: stretch;
+    gap: 12px;
+  }
+
+  .butterfly-card .card-top h3 {
+    width: auto !important;
+  }
+
+  .butterfly-card .card-top div {
+    border-radius: 12px !important;
+    padding: 8px 14px;
+  }
+
+  .butterfly-card .card-desc,
+  .butterfly-card:nth-child(n) .card-desc {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Info cards */
+  .user-card,
+  .section-1 .user-card,
+  .user-card-container .user-card,
+  .keuntungan_ai .box-container .user-card {
+    width: 100% !important;
+    height: auto !important;
+    padding: 20px;
+    gap: 12px;
+  }
+
+  .user-card-container {
+    width: 100%;
+  }
+
+  .keuntungan_ai .box-container {
+    gap: 40px;
+    padding-top: 32px;
+  }
+
+  .card-number {
+    height: 44px;
+    width: 44px;
+  }
+}
